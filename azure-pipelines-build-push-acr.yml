@@ -16,7 +16,7 @@ steps:
     displayName: 'Login to ACR'
     inputs:
       command: 'login'
-      containerRegistry: 'SC-ACR-Sum2Devops'   # <-- Cambia al nombre real de tu Service Connection
+      containerRegistry: 'SC-ACR-Sum2Devops'  # <-- Cambia al nombre real de tu Service Connection
 
   - task: Docker@2
     displayName: 'Build and Push'
